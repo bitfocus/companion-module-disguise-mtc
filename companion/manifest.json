@@ -1,9 +1,11 @@
 {
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
 	"id": "disguise-mtc",
-	"name": "disguise-multi-transport-control",
+	"name": "disguise-mtc",
 	"shortname": "disguise-mtc",
-	"description": "Disguise Multi Transport Control",
-	"version": "2.1.0",
+	"description": "Controls the transports of a disguise MultiTransport Manager",
+	"version": "0.0.0",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-disguise-mtc.git",
 	"bugs": "https://github.com/bitfocus/companion-module-disguise-mtc/issues",
@@ -13,22 +15,22 @@
 			"email": "snapfiles@icloud.com"
 		},
 		{
-			"name": "William Viker",
-			"email": "william@bitfocus.io"
-		},
-		{
 			"name": "Ted Charles Brown",
 			"email": "tedcharlesbrown@gmail.com"
+		},
+		{
+			"name": "William Viker",
+			"email": "william@bitfocus.io"
 		}
 	],
 	"runtime": {
-		"type": "node22",
+		"type": "node26",
 		"api": "nodejs-ipc",
 		"apiVersion": "0.0.0",
-		"entrypoint": "../main.js"
+		"entrypoint": "../src/main.js"
 	},
 	"legacyIds": [],
 	"manufacturer": "Disguise",
-	"products": ["Disguise - Multi Transport Control"],
-	"keywords": ["Media Server", "D3", "Disguise"]
+	"products": ["Multi Transport Control"],
+	"keywords": ["Media Server", "D3", "MTC"]
 }
